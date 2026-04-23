@@ -1,0 +1,470 @@
+/* ============================================
+   🎬 CineClássico - Estilos do Site de Cinema
+   Tema: Preto, Vermelho e Dourado
+   ============================================ */
+
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --preto: #0a0a0a;
+    --preto-claro: #1a1a1a;
+    --vermelho: #c41e3a;
+    --vermelho-escuro: #8b0000;
+    --dourado: #d4af37;
+    --dourado-claro: #f4d03f;
+    --branco: #f5f5f5;
+    --cinza: #888;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background: linear-gradient(135deg, var(--preto) 0%, #1a0a0a 50%, var(--preto) 100%);
+    color: var(--branco);
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+header {
+    background: linear-gradient(90deg, var(--preto) 0%, var(--preto-claro) 50%, var(--preto) 100%);
+    border-bottom: 3px solid var(--dourado);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.2);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo .icone {
+    font-size: 2.5rem;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.logo h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.8rem;
+    color: var(--dourado);
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    letter-spacing: 3px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 8px 20px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+nav a:hover {
+    color: var(--dourado);
+    border-color: var(--dourado);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+nav a.ativo {
+    background: var(--vermelho);
+    color: var(--branco);
+    border-color: var(--vermelho);
+    font-weight: bold;
+}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(180deg, rgba(196, 30, 58, 0.1) 0%, transparent 100%);
+}
+
+.hero h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    color: var(--dourado);
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--cinza);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ============================================
+   VITRINE - CARDS DOS FILMES
+   ============================================ */
+.vitrine {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 35px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: linear-gradient(145deg, var(--preto-claro) 0%, #2a1a1a 100%);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid var(--dourado);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(212, 175, 55, 0.3);
+    border-color: var(--vermelho);
+}
+
+.card-imagem {
+    position: relative;
+    overflow: hidden;
+    height: 400px;
+}
+
+.card-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-imagem img {
+    transform: scale(1.1);
+}
+
+.ano {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: var(--vermelho);
+    color: var(--branco);
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.card-conteudo {
+    padding: 25px;
+}
+
+.card-conteudo h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 1.5rem;
+    color: var(--dourado);
+    margin-bottom: 12px;
+}
+
+.sinopse {
+    color: var(--cinza);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.btn-saiba {
+    background: linear-gradient(90deg, var(--vermelho) 0%, var(--vermelho-escuro) 100%);
+    color: var(--branco);
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.btn-saiba:hover {
+    background: linear-gradient(90deg, var(--dourado) 0%, var(--dourado-claro) 100%);
+    color: var(--preto);
+    transform: scale(1.05);
+}
+
+/* ============================================
+   PÁGINA DE CONTATO
+   ============================================ */
+.contato-container {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.info-contato {
+    background: linear-gradient(145deg, var(--preto-claro) 0%, #2a1a1a 100%);
+    padding: 35px;
+    border-radius: 15px;
+    border: 2px solid var(--dourado);
+    height: fit-content;
+}
+
+.info-contato h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--dourado);
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--vermelho);
+    padding-bottom: 10px;
+}
+
+.info-contato p {
+    margin-bottom: 15px;
+    color: var(--cinza);
+    font-size: 1rem;
+}
+
+.info-contato p strong {
+    color: var(--dourado);
+}
+
+.redes {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    font-size: 1.8rem;
+}
+
+.redes span {
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.redes span:hover {
+    transform: scale(1.2);
+}
+
+/* ============================================
+   FORMULÁRIO
+   ============================================ */
+.formulario {
+    background: linear-gradient(145deg, var(--preto-claro) 0%, #2a1a1a 100%);
+    padding: 35px;
+    border-radius: 15px;
+    border: 2px solid var(--dourado);
+}
+
+.formulario h3 {
+    font-family: 'Cinzel', serif;
+    color: var(--dourado);
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--vermelho);
+    padding-bottom: 10px;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    color: var(--dourado);
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid var(--cinza);
+    border-radius: 10px;
+    background: var(--preto);
+    color: var(--branco);
+    font-size: 1rem;
+    font-family: 'Lato', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: var(--dourado);
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #555;
+}
+
+.btn-enviar {
+    background: linear-gradient(90deg, var(--vermelho) 0%, var(--vermelho-escuro) 100%);
+    color: var(--branco);
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.btn-enviar:hover {
+    background: linear-gradient(90deg, var(--dourado) 0%, var(--dourado-claro) 100%);
+    color: var(--preto);
+    transform: scale(1.02);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* ============================================
+   MODAL
+   ============================================ */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    backdrop-filter: blur(5px);
+}
+
+.modal-conteudo {
+    background: linear-gradient(145deg, var(--preto-claro) 0%, #2a1a1a 100%);
+    margin: 10% auto;
+    padding: 35px;
+    border-radius: 15px;
+    border: 3px solid var(--dourado);
+    width: 80%;
+    max-width: 500px;
+    position: relative;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.modal-conteudo.sucesso {
+    border-color: #2ecc71;
+    text-align: center;
+}
+
+.modal-conteudo.sucesso h3 {
+    color: #2ecc71;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 15px;
+}
+
+.fechar {
+    color: var(--cinza);
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.fechar:hover {
+    color: var(--vermelho);
+}
+
+#modal-titulo {
+    font-family: 'Cinzel', serif;
+    color: var(--dourado);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+#modal-texto {
+    color: var(--cinza);
+    line-height: 1.7;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background: var(--preto);
+    border-top: 3px solid var(--dourado);
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+footer p {
+    color: var(--cinza);
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+/* ============================================
+   RESPONSIVO
+   ============================================ */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .vitrine {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .contato-container {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 6px 15px;
+    }
+}

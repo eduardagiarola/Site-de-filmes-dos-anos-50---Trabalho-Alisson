@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📬 Contato - CineClássico</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="icone">🎬</span>
+            <h1>CineClássico</h1>
+        </div>
+        <nav>
+            <a href="index.html">Vitrine</a>
+            <a href="contato.html" class="ativo">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Fale Conosco</h2>
+            <p>Envie sua mensagem, sugestão de filme ou apenas diga olá! 🎬</p>
+        </section>
+
+        <section class="contato-container">
+            <div class="info-contato">
+                <h3>📽️ Informações</h3>
+                <p><strong>Email:</strong> contato@cineclassico.com</p>
+                <p><strong>Telefone:</strong> (11) 99999-9999</p>
+                <p><strong>Endereço:</strong> Rua do Cinema, 1950 - Hollywood, SP</p>
+                <div class="redes">
+                    <span>🎞️</span>
+                    <span>📸</span>
+                    <span>🐦</span>
+                    <span>▶️</span>
+                </div>
+            </div>
+
+            <form class="formulario" onsubmit="enviarMensagem(event)">
+                <h3>✉️ Envie uma Mensagem</h3>
+
+                <div class="campo">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">
+                    <span>📨 Enviar Mensagem</span>
+                </button>
+            </form>
+        </section>
+
+        <div id="modal-sucesso" class="modal">
+            <div class="modal-conteudo sucesso">
+                <span class="fechar" onclick="fecharModalSucesso()">&times;</span>
+                <h3>✅ Mensagem Enviada!</h3>
+                <p>Obrigado pelo contato. Responderemos em breve!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>🎬 CineClássico &copy; 2026 - Todos os direitos reservados</p>
+        <p>Feito com ❤️ para amantes do cinema</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

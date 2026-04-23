@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 CineClássico - Filmes dos Anos 50</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <span class="icone">🎬</span>
+            <h1>CineClássico</h1>
+        </div>
+        <nav>
+            <a href="index.html" class="ativo">Vitrine</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Os Maiores Clássicos do Cinema</h2>
+            <p>Uma coleção especial dos filmes mais marcantes dos anos 50</p>
+        </section>
+
+        <section class="vitrine">
+            <div class="card" onclick="mostrarDetalhes('cinderela')">
+                <div class="card-imagem">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZWY3ZTM4YTUtZjg1OC00NjM2LTllMTItZjA4MGU0MzcwNjhkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Cinderela (1950)">
+                    <span class="ano">1950</span>
+                </div>
+                <div class="card-conteudo">
+                    <h3>Cinderela</h3>
+                    <p class="sinopse">Uma jovem oprimida por sua madrasta e irmãs descobre que seus sonhos podem se tornar realidade com um pouco de magia. O clássico da Disney que encantou gerações.</p>
+                    <button class="btn-saiba">Saiba Mais ✨</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="mostrarDetalhes('cantando')">
+                <div class="card-imagem">
+                    <img src="https://m.media-amazon.com/images/M/MV5BZDRjNGViMjQtOThlMi00MTA3LThkYzQtNzJkYjBkNTUyODJiXkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_.jpg" alt="Cantando na Chuva (1952)">
+                    <span class="ano">1952</span>
+                </div>
+                <div class="card-conteudo">
+                    <h3>Cantando na Chuva</h3>
+                    <p class="sinopse">Em Hollywood, durante a transição do cinema mudo para o falado, um astro lida com as mudanças enquanto se apaixona por uma jovem talentosa. Um musical inesquecível!</p>
+                    <button class="btn-saiba">Saiba Mais 🎵</button>
+                </div>
+            </div>
+
+            <div class="card" onclick="mostrarDetalhes('janela')">
+                <div class="card-imagem">
+                    <img src="https://m.media-amazon.com/images/M/MV5BODZhOWI1ODgtMzdiOS00YjNkLTgwOGUtYmIyZDg5ZmQwMzQ1XkEyXkFqcGc@._V1_.jpg" alt="Janela Indiscreta (1954)">
+                    <span class="ano">1954</span>
+                </div>
+                <div class="card-conteudo">
+                    <h3>Janela Indiscreta</h3>
+                    <p class="sinopse">Um fotógrafo profissional, confinado em seu apartamento com uma perna quebrada, espiona os vizinhos e suspeita que um deles cometeu um assassinato. Suspense de Hitchcock!</p>
+                    <button class="btn-saiba">Saiba Mais 🔍</button>
+                </div>
+            </div>
+        </section>
+
+        <div id="modal" class="modal">
+            <div class="modal-conteudo">
+                <span class="fechar" onclick="fecharModal()">&times;</span>
+                <h3 id="modal-titulo"></h3>
+                <p id="modal-texto"></p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>🎬 CineClássico &copy; 2026 - Todos os direitos reservados</p>
+        <p>Feito com ❤️ para amantes do cinema</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
